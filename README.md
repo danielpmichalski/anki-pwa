@@ -16,7 +16,7 @@ Add it to your home screen and it feels like a native app, with no App Store and
 ## Goals
 
 - A clean, touch-friendly UI that feels familiar to AnkiDroid and AnkiMobile users, without copying their artwork or trademarks.
-- Works with Anki sync servers: [anki-cloud](https://github.com/danielpmichalski/anki-cloud) (hosted at [decks.my](https://decks.my)), a self-hosted Anki sync server, and other compatible servers.
+- Works with Anki sync servers: [anki-cloud](https://github.com/danielpmichalski/anki-cloud), a self-hosted Anki sync server, and other compatible servers. Syncing with AnkiWeb is being investigated.
 - Your collection stays yours: no tracking, no lock-in. Everything syncs back to your regular Anki setup.
 - Fully open source (AGPL-3.0).
 
@@ -34,7 +34,7 @@ Work is planned in [GitHub milestones](https://github.com/danielpmichalski/anki-
 
 ## Compatibility notes
 
-A browser app can only talk to a sync server that allows it (CORS). anki-cloud / decks.my will support this. For other servers a small proxy may be needed. How the PWA talks to sync servers is being decided in the first milestone.
+A browser app can only talk to a sync server that allows it (CORS). anki-cloud will support this. For other servers, including AnkiWeb, a small proxy may be needed. How the PWA talks to sync servers is being decided in the first milestone.
 
 ## Contributing
 
